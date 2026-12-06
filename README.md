@@ -2,7 +2,7 @@
 
 A Streamlit app that classifies leaf images into 38 plant and condition classes.
 
-🔗 **Live Demo:** https://plant-disease-xbg5aptesufaeox4mnwxxh.streamlit.app/
+🔗 **Live Demo:** [Vercel](https://plant-disease-swart-ten.vercel.app/) · [Streamlit](https://plant-disease-xbg5aptesufaeox4mnwxxh.streamlit.app/)
 
 ## 🧠 Model
 - MobileNetV2, input 128 x 128 RGB
